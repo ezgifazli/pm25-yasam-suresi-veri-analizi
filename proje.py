@@ -57,5 +57,6 @@ plt.ylabel("Life Expectancy")
 # Izgara
 plt.grid(True)
 
+plt.savefig("pm25_yasam_suresi_grafik.png", dpi=300, bbox_inches="tight")
 # Grafiği gösterme
 plt.show()
